@@ -1,0 +1,6 @@
+{
+  "name": "Flowzint SupportIQ AI",
+  "description": "Intelligent customer support chatbot for Flowzint, with retrieval-augmented generation (RAG), conversation memory, emotional sentiment-tracking, and an automated escalation dashboard for support agents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

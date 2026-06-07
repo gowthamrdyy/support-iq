@@ -1,0 +1,264 @@
+{
+  "sessions": [
+    {
+      "id": "session-1780837087913",
+      "startTime": "2026-06-07T12:58:34.165Z",
+      "messages": [
+        {
+          "id": "user-1780837114165",
+          "sender": "user",
+          "text": "I received a damaged package. This service is terrible, please fix.",
+          "timestamp": "2026-06-07T12:58:34.165Z",
+          "sentiment": "negative",
+          "frustrationScore": 75
+        },
+        {
+          "id": "sys-1780837121570",
+          "sender": "system",
+          "text": "Flowzint system: Critical priority detected. Conversation escalated automatically. Ticket SUP-2026-004 created.",
+          "timestamp": "2026-06-07T12:58:41.570Z"
+        },
+        {
+          "id": "bot-1780837121550",
+          "sender": "bot",
+          "text": "I am deeply sorry to hear that your package arrived damaged! I completely understand your frustration, and this is certainly not the standard of service we aim to provide. Let's get this resolved for you immediately.\n\nHere is what we will do to make this right:\n\n1. **Provide Details**: Please reply to this message or email **support@flowzint.com** with your **order number** and clear **photos** of the damaged packaging and items.\n2. **Choose Your Resolution**:\n   - **Free Replacement**: We can ship a brand-new replacement to you immediately at no extra cost.\n   - **Full Refund**: We can process a complete refund back to your original payment method.\n   - **Return Shipping**: We will provide a pre-paid shipping label for the damaged item, so you will not have to pay anything extra.\n\nSince this has been a frustrating experience, I have also escalated this ticket to a human specialist to ensure you are prioritized and taken care of immediately.\n\n💡 **Smart Escalation System**: *Your inquiry has been automatically escalated. Standard Ticket **SUP-2026-004** (High priority) has been successfully created. One of our support managers will contact you at sree@gmail.com very shortly.*",
+          "timestamp": "2026-06-07T12:58:41.550Z",
+          "sentiment": "positive",
+          "frustrationScore": 0
+        },
+        {
+          "id": "user-1780837139539",
+          "sender": "user",
+          "text": "Please connect me with a human representative.",
+          "timestamp": "2026-06-07T12:58:59.539Z",
+          "sentiment": "negative",
+          "frustrationScore": 75
+        },
+        {
+          "id": "bot-1780837146344",
+          "sender": "bot",
+          "text": "I understand completely. I am transferring you to a human representative right now. Your ticket **SUP-2026-004** has already been flagged as high priority, and one of our support managers will contact you directly at **sree@gmail.com** very shortly to assist you with your damaged package. Thank you for your patience.",
+          "timestamp": "2026-06-07T12:59:06.344Z",
+          "sentiment": "positive",
+          "frustrationScore": 0
+        }
+      ],
+      "riskLevel": "High",
+      "customerName": "reddy",
+      "customerEmail": "sree@gmail.com",
+      "lastActive": "2026-06-07T12:58:59.539Z",
+      "ticketId": "SUP-2026-004"
+    },
+    {
+      "id": "session-1780837261462",
+      "startTime": "2026-06-07T13:01:11.774Z",
+      "messages": [
+        {
+          "id": "user-1780837271774",
+          "sender": "user",
+          "text": "hello",
+          "timestamp": "2026-06-07T13:01:11.774Z",
+          "sentiment": "positive",
+          "frustrationScore": 0
+        },
+        {
+          "id": "bot-1780837276215",
+          "sender": "bot",
+          "text": "Hello Yu! 👋\n\nWelcome to our customer support! I am Flowzint Support, your intelligent virtual assistant. I'm here to help make your shopping experience as smooth as possible.\n\nHow can I assist you today? Feel free to ask me about:\n\n*   **Shipping & Delivery** (rates, timelines, and international shipping)\n*   **Returns & Refunds** (our 30-day policy, free options, and processing times)\n*   **Orders & Cancellations**\n*   **Payment Options & Issues**\n*   **Account Support** (password resets or locked profiles)\n\nSimply type your question, and I'll find the information you need!",
+          "timestamp": "2026-06-07T13:01:16.215Z",
+          "sentiment": "positive",
+          "frustrationScore": 0
+        }
+      ],
+      "riskLevel": "Low",
+      "customerName": "yu",
+      "customerEmail": "iamgowthamsree@gmail.com",
+      "lastActive": "2026-06-07T13:01:11.774Z"
+    }
+  ],
+  "tickets": [
+    {
+      "id": "SUP-2026-001",
+      "sessionId": "preload-session-1",
+      "customerName": "Alex Mercer",
+      "customerEmail": "alex.mercer@gmail.com",
+      "subject": "Stuck shipment for order #ORD-88219",
+      "status": "Escalated",
+      "priority": "High",
+      "createdAt": "2026-06-06T10:15:00Z",
+      "updatedAt": "2026-06-07T11:00:00Z",
+      "messages": [
+        {
+          "id": "m1",
+          "sender": "user",
+          "text": "My shipment has not updated in 5 days! What is going on?",
+          "timestamp": "2026-06-06T10:15:00Z",
+          "sentiment": "negative",
+          "frustrationScore": 80
+        },
+        {
+          "id": "m2",
+          "sender": "bot",
+          "text": "I'm very sorry to hear that. I'm connecting you with an escalation agent to immediately check this shipment tracking error.",
+          "timestamp": "2026-06-06T10:15:30Z"
+        }
+      ],
+      "notes": "Customer contacted support regarding shipment stasis. Agent checking with FedEx shipping representative."
+    },
+    {
+      "id": "SUP-2026-002",
+      "sessionId": "preload-session-2",
+      "customerName": "Eleanor Vance",
+      "customerEmail": "eleanor.v@yahoo.com",
+      "subject": "Refund status for returning boots",
+      "status": "Open",
+      "priority": "Medium",
+      "createdAt": "2026-06-07T08:32:00Z",
+      "updatedAt": "2026-06-07T08:32:00Z",
+      "messages": [
+        {
+          "id": "m3",
+          "sender": "user",
+          "text": "I returned my leather boots last week but haven't seen a refund yet.",
+          "timestamp": "2026-06-07T08:32:00Z",
+          "sentiment": "neutral",
+          "frustrationScore": 40
+        }
+      ],
+      "notes": "Awaiting inspection of returned item at our primary fulfillment center."
+    },
+    {
+      "id": "SUP-2026-003",
+      "sessionId": "preload-session-3",
+      "customerName": "Michael Chang",
+      "customerEmail": "mchang@outlook.com",
+      "subject": "Cannot complete Affirm finance option",
+      "status": "Resolved",
+      "priority": "Low",
+      "createdAt": "2026-06-05T14:20:00Z",
+      "updatedAt": "2026-06-06T09:30:00Z",
+      "messages": [
+        {
+          "id": "m4",
+          "sender": "user",
+          "text": "Is Affirm working? My payment failed twice.",
+          "timestamp": "2026-06-05T14:20:00Z",
+          "sentiment": "negative",
+          "frustrationScore": 65
+        },
+        {
+          "id": "m5",
+          "sender": "bot",
+          "text": "Hi Michael, let me help reset your Affirm payment pipeline.",
+          "timestamp": "2026-06-05T14:21:00Z"
+        }
+      ],
+      "notes": "Resolved by updating cart state and directing user to Affirm checkout portal directly. Customer verified success."
+    },
+    {
+      "id": "SUP-2026-004",
+      "sessionId": "session-1780837087913",
+      "customerName": "reddy",
+      "customerEmail": "sree@gmail.com",
+      "subject": "Automated AI Escalation: I received a damaged package. This servi...",
+      "status": "Escalated",
+      "priority": "High",
+      "createdAt": "2026-06-07T12:58:41.550Z",
+      "updatedAt": "2026-06-07T12:59:06.345Z",
+      "messages": [
+        {
+          "id": "user-1780837114165",
+          "sender": "user",
+          "text": "I received a damaged package. This service is terrible, please fix.",
+          "timestamp": "2026-06-07T12:58:34.165Z",
+          "sentiment": "negative",
+          "frustrationScore": 75
+        },
+        {
+          "id": "bot-1780837121550",
+          "sender": "bot",
+          "text": "I am deeply sorry to hear that your package arrived damaged! I completely understand your frustration, and this is certainly not the standard of service we aim to provide. Let's get this resolved for you immediately.\n\nHere is what we will do to make this right:\n\n1. **Provide Details**: Please reply to this message or email **support@flowzint.com** with your **order number** and clear **photos** of the damaged packaging and items.\n2. **Choose Your Resolution**:\n   - **Free Replacement**: We can ship a brand-new replacement to you immediately at no extra cost.\n   - **Full Refund**: We can process a complete refund back to your original payment method.\n   - **Return Shipping**: We will provide a pre-paid shipping label for the damaged item, so you will not have to pay anything extra.\n\nSince this has been a frustrating experience, I have also escalated this ticket to a human specialist to ensure you are prioritized and taken care of immediately.\n\n💡 **Smart Escalation System**: *Your inquiry has been automatically escalated. Standard Ticket **SUP-2026-004** (High priority) has been successfully created. One of our support managers will contact you at sree@gmail.com very shortly.*",
+          "timestamp": "2026-06-07T12:58:41.550Z",
+          "sentiment": "positive",
+          "frustrationScore": 0
+        },
+        {
+          "id": "user-1780837139539",
+          "sender": "user",
+          "text": "Please connect me with a human representative.",
+          "timestamp": "2026-06-07T12:58:59.539Z",
+          "sentiment": "negative",
+          "frustrationScore": 75
+        },
+        {
+          "id": "bot-1780837146344",
+          "sender": "bot",
+          "text": "I understand completely. I am transferring you to a human representative right now. Your ticket **SUP-2026-004** has already been flagged as high priority, and one of our support managers will contact you directly at **sree@gmail.com** very shortly to assist you with your damaged package. Thank you for your patience.",
+          "timestamp": "2026-06-07T12:59:06.344Z",
+          "sentiment": "positive",
+          "frustrationScore": 0
+        }
+      ],
+      "notes": "Created automatically by Flowzint Support's Smart Escalation Engine. User frustration score reached 75 (High level)."
+    }
+  ],
+  "analytics": {
+    "totalConversations": 14,
+    "totalTickets": 4,
+    "openTickets": 1,
+    "escalatedTickets": 2,
+    "resolvedTickets": 1,
+    "averageSentimentScore": 63,
+    "sentimentDistribution": {
+      "positive": 5,
+      "neutral": 5,
+      "negative": 5
+    },
+    "escalationRate": 14,
+    "resolutionRate": 25,
+    "hourlyTraffic": [
+      {
+        "hour": "08:00 AM",
+        "count": 1
+      },
+      {
+        "hour": "09:00 AM",
+        "count": 3
+      },
+      {
+        "hour": "10:00 AM",
+        "count": 2
+      },
+      {
+        "hour": "11:00 AM",
+        "count": 4
+      },
+      {
+        "hour": "12:00 PM",
+        "count": 9
+      },
+      {
+        "hour": "01:00 PM",
+        "count": 2
+      }
+    ],
+    "categoryDistribution": [
+      {
+        "category": "returns",
+        "count": 4
+      },
+      {
+        "category": "shipping",
+        "count": 3
+      },
+      {
+        "category": "payment",
+        "count": 3
+      },
+      {
+        "category": "account",
+        "count": 2
+      }
+    ]
+  }
+}
